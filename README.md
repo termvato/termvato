@@ -9,7 +9,7 @@ BEng Mechanical Engineering, University of Warwick, First Class (2026).
 
 ## Current work: a calibrated digital twin of the SO-101 arm
 
-<img src="img/so101_twin.jpg" alt="SO-101 arm, real and simulated" width="100%">
+<p align="center"><img src="img/so101_twin.jpg" alt="SO-101 arm, real and simulated" width="100%"></p>
 
 Stock MuJoCo models of the SO-101 use servo gains far from what the STS3215 servos actually run, so a policy that works in
 simulation drifts on the real arm. I identify the servo control loop of each joint and fit a twin to one real arm.
@@ -24,25 +24,25 @@ Report: [vatolabs.com/sysid-report](https://vatolabs.com/sysid-report) · Code: 
 **Upstream:** [Rhoban/bam #29](https://github.com/Rhoban/bam/pull/29) (merged Dec 2026) adds a model of the STS3215 firmware
 acceleration profile (registers 41, 85 and 86) to BAM. The register limit was first reported by T-K-233 in #20.
 
-<img src="img/bam_accel_profile.png" alt="43 degree step on a load: real servo vs stock Menagerie vs BAM vs BAM with firmware profile" width="70%">
+<p align="center"><img src="img/bam_accel_profile.png" alt="43 degree step on a load: real servo vs stock Menagerie vs BAM vs BAM with firmware profile" width="70%"></p>
 
 ## Hackathons
 
 <table>
 <tr>
-<td width="34%"><img src="img/rocky_robotics.png" alt="R2 Rocky Robotics"></td>
+<td align="center" valign="middle" width="34%"><img src="img/rocky_robotics.png" alt="R2 Rocky Robotics"></td>
 <td><b>1st place</b>, Physical AI Hack London, 17 Oct 2026<br>
 <b>R² Rocky Robotics</b>: retrofit autonomy for quarry haul trucks. Team of 4. My part: business case, quarry simulator built from a drone scan, voice radio for fleet commands, 3D operations view, branding.<br>
 <a href="https://github.com/desmondzee/mining">desmondzee/mining</a></td>
 </tr>
 <tr>
-<td><img src="img/orchestra.png" alt="Orchestra architecture"></td>
+<td align="center" valign="middle"><img src="img/orchestra.png" alt="Orchestra architecture"></td>
 <td><b>Winner, Hugging Face Desk Hero track</b>, HackLab #2 Berlin, 21-22 Nov 2026<br>
 <b>Orchestra</b>: a skill is built once for one SO-101 arm, then deployed across every arm plugged in, with live re-planning when an arm joins, a grasp misses or an arm drops out.<br>
 <a href="https://github.com/termvato/HFTeamA">HFTeamA</a></td>
 </tr>
 <tr>
-<td><img src="img/dave.jpg" alt="DAVE part detection on the real cell cameras"></td>
+<td align="center" valign="middle"><img src="img/dave.jpg" alt="DAVE part detection on the real cell cameras"></td>
 <td><b>2nd in simulation, 3rd on the real arm, judges' award for best technology</b>, Reality Check (AI Engine), London, 28-29 Nov 2026<br>
 <b>DAVE</b>: a UR12e places bolts, nuts and washers from a text instruction. The policy rebuilds the scene in a copy of the simulator, plans there, and checks every reading on the real arm against the plan. I designed the architecture and wrote about 90% of the code.<br>
 <a href="https://github.com/termvato/DAVE">DAVE</a> · <a href="https://github.com/termvato/dave-policy">dave-policy</a></td>
@@ -51,7 +51,7 @@ acceleration profile (registers 41, 85 and 86) to BAM. The register limit was fi
 
 ## MRV: Monopedal Reconnaissance Vehicle (dissertation)
 
-<p>
+<p align="center">
 <img src="img/mrv_robot.jpg" alt="MRV" height="260">
 <img src="img/mrv_jump.jpg" alt="MRV jump test" height="260">
 </p>
@@ -65,22 +65,22 @@ reliability of 57% was traced to cam asymmetry in the release mechanism and leg 
 
 <table>
 <tr>
-<td width="40%"><img src="img/pendulum.jpg" alt="Reaction-wheel pendulum recovery"></td>
+<td align="center" valign="middle" width="40%"><img src="img/pendulum.jpg" alt="Reaction-wheel pendulum recovery"></td>
 <td><a href="https://github.com/termvato/isaac-ros-pendulum"><b>isaac-ros-pendulum</b></a><br>
 Reaction-wheel inverted pendulum in Isaac Sim, balanced by an LQR controller running as a separate ROS 2 node. The design is speed-limited: a quarter of the torque costs only 1° of recoverable lean.</td>
 </tr>
 <tr>
-<td><img src="img/room_change.jpg" alt="Room change detection"></td>
+<td align="center" valign="middle"><img src="img/room_change.jpg" alt="Room change detection"></td>
 <td><a href="https://github.com/termvato/Humanoid-Spatial-Challenge"><b>Humanoid-Spatial-Challenge</b></a><br>
 Two phone videos of the same room, before and after. Builds one 3D model from both and finds what was moved, added or removed.</td>
 </tr>
 <tr>
-<td><img src="img/phone_to_panda.jpg" alt="Phone recording to simulated Panda"></td>
+<td align="center" valign="middle"><img src="img/phone_to_panda.jpg" alt="Phone recording to simulated Panda"></td>
 <td><a href="https://github.com/termvato/Humanoid-Learning-Challenge"><b>Humanoid-Learning-Challenge</b></a><br>
 An iPhone recording of my hand moving a jug becomes robot demonstrations for a Panda in LIBERO, used to train ACT and SmolVLA policies.</td>
 </tr>
 <tr>
-<td><img src="img/piano.jpg" alt="Solenoid bank behind the piano strings"></td>
+<td align="center" valign="middle"><img src="img/piano.jpg" alt="Solenoid bank behind the piano strings"></td>
 <td><a href="https://github.com/termvato/PianoPlayer"><b>PianoPlayer</b></a><br>
 88 solenoids fitted into a Yamaha C-113 upright, up to 44 keys at once, about 70 hours. The electronics and firmware are Ben Switzer's open design (MIT); my work is the physical integration.</td>
 </tr>
