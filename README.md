@@ -1,4 +1,4 @@
-<p align="center"><img src="img/banner.jpg" alt="MRV jump, chronophotograph" width="100%"></p>
+<p align="center"><img src="img/banner.jpg" alt="SO-101 arm, simulated motion" width="100%"></p>
 
 # Vakhtang (Vato) Inasaridze
 
@@ -8,8 +8,6 @@ BEng Mechanical Engineering, University of Warwick, First Class (2026).
 [vatolabs.com](https://vatolabs.com) · [LinkedIn](https://www.linkedin.com/in/vakhtang-inasaridze) · [VatoLabs](https://github.com/VatoLabs)
 
 ## Current work: a calibrated digital twin of the SO-101 arm
-
-<p align="center"><img src="img/so101_twin.jpg" alt="SO-101 arm, real and simulated" width="100%"></p>
 
 Stock MuJoCo models of the SO-101 use servo gains far from what the STS3215 servos actually run, so a policy that works in
 simulation drifts on the real arm. I identify the servo control loop of each joint and fit a twin to one real arm.
