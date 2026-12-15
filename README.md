@@ -49,10 +49,7 @@ acceleration profile (registers 41, 85 and 86) to BAM. The register limit was fi
 
 ## MRV: Monopedal Reconnaissance Vehicle (dissertation)
 
-<p align="center">
-<img src="img/mrv_robot.jpg" alt="MRV" height="260">
-<img src="img/mrv_jump.jpg" alt="MRV jump test" height="260">
-</p>
+<p align="center"><img src="img/mrv_jump_wide.jpg" alt="MRV jump, chronophotograph" width="100%"></p>
 
 A 360 g jumping robot stabilised by two reaction wheels. I built it alone in 24 weeks: mechanism, 4-layer PCB and firmware
 (Teensy 4.0, C++, gains derived in MATLAB). Mean jump 41.1 ± 1.2 cm against a theoretical maximum of 60.6 cm. Jump
